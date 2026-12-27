@@ -1,0 +1,10 @@
+# CAD backups
+*.bak
+
+# Slicer output
+*.gcode
+*.bgcode
+
+# OS files
+.DS_Store
+Thumbs.db
