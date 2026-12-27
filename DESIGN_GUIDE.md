@@ -99,7 +99,7 @@ tool-name-holder/
     └── holders.png
 ```
 
-In the design's README, include the exact tool and model number, footprint and height, placement, print notes, the main fit parameters, and whether it has been test-printed. Then add it to the table in the [main README](README.md).
+Keep the design's README short: a link or model number for the tool, images, size, placement, fit parameters, and whether it has been test-printed. Then add it to the table in the [main README](README.md).
 
 ## Before publishing
 

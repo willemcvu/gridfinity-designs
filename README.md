@@ -1,13 +1,7 @@
 # Gridfinity designs
 
-3D-printable [Gridfinity](https://gridfinity.xyz/) holders for specific tools.
+| Design | Preview | Size |
+|---|---|---|
+| [Breaker bar holder](breaker-bar-holder/) ([HF 58627](https://www.harborfreight.com/12-in-drive-extendable-breaker-bar-58627.html)) | <a href="breaker-bar-holder/"><img src="breaker-bar-holder/images/with-bar.png" width="400" alt="Breaker bar holder"></a> | 10×1 |
 
-| Design | Preview | Grid footprint | Holds |
-|---|---|---|---|
-| [Breaker bar holder](breaker-bar-holder/) | <a href="breaker-bar-holder/"><img src="breaker-bar-holder/images/with-bar.png" width="400" alt="Breaker bar in its two holders on a 42 mm grid"></a> | 10×1 (two 3×1 holders) | Quinn 1/2 in. drive extendable breaker bar (Harbor Freight 58627) |
-
-Each folder has STL files ready to slice, a STEP file for use in any CAD program, and the parametric SolidCraft source (`.sc`).
-
-The grid lines in the previews are 42 mm apart, so each square is one Gridfinity unit.
-
-**Making another one?** The [design guide](DESIGN_GUIDE.md) has the dimensions, steps and [templates](templates/) for matching this style.
+Grid squares are 42 mm. To make a matching design, see the [design guide](DESIGN_GUIDE.md).
