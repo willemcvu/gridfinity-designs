@@ -2,7 +2,9 @@
 
 Gridfinity holder for the Quinn 1/2 in. drive extendable breaker bar ([Harbor Freight 58627](https://www.harborfreight.com/12-in-drive-extendable-breaker-bar-58627.html)), stored flat and fully collapsed (16 in. long).
 
-![Holders with a simplified model of the bar](images/with-bar.png)
+![Breaker bar in its two holders on a Gridfinity baseplate](images/with-bar.png)
+
+*Shown on a 12×3 baseplate for scale (42 mm per square). The baseplate is not included.*
 
 Two separate 3×1 holders support the ends of the bar and leave the middle open to grab. Walls at both ends keep the bar within the 10-unit footprint. The head holder follows the shape of the locking collar, which stops the bar sliding lengthwise.
 
@@ -17,7 +19,7 @@ Two separate 3×1 holders support the ends of the bar and leave the middle open 
 | `breaker-bar-holder.step` | Both holders, in position |
 | `breaker-bar-holder.sc` | Parametric SolidCraft source, including the bar model |
 
-![The two holders](images/holders.png)
+![The two empty holders on the baseplate](images/holders.png)
 
 ## Size
 
