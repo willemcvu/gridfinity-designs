@@ -57,25 +57,34 @@ Don't round or change the feet. They have to fit standard baseplates.
    - exported STLs are watertight and the right size
 8. **Export, make the previews and add a README** as described below.
 
-The templates run through SolidCraft's MCP `run_script` tool. In any other CAD program, use the dimensions above.
+The starter template runs through SolidCraft's MCP `run_script` tool. In any other CAD program, use the dimensions above.
 
 > **Units:** write `mm` on every size in a script. SolidCraft reads bare sizes in the document's units, so a design set to inches turns `0.8` into 0.8 inches.
 
 ## Preview images
 
-Every design gets the same style of picture, so sizes are easy to compare.
+Every design gets the same style of picture, with a faint 42 mm grid behind it to show its size.
 
-1. Work in a copy of the design, so the baseplate doesn't end up in the source file.
-2. Centre the design on the origin, then run [`templates/preview-baseplate.ts`](templates/preview-baseplate.ts) with one empty grid unit on every side.
-3. Hide sketches, the ground grid and the axes.
-4. Render at 1400 × 700 from camera position `[150, -260, 210]` looking at `[0, 0, 5]`. For other sizes, keep the direction and move the camera nearer or farther.
-5. Save one image with the tool and one without.
+1. Centre the design on the origin, with its feet on Z = 0.
+2. Hide sketches, the ground grid and the axes.
+3. Render a **transparent, orthographic** PNG at 1400 × 700, from camera position `[150, -260, 210]` looking at `[0, 0, 5]`. With SolidCraft's MCP `screenshot` tool, that is `transparent: true` and `fov: 0`.
+4. Add the grid with [`templates/preview_grid.py`](templates/preview_grid.py), giving the footprint in grid units. It needs only Python 3:
+
+   ```
+   python3 templates/preview_grid.py render.png preview.png 10 1
+   ```
+
+5. Check that the holders line up with the grid squares.
+6. Make one image with the tool and one without.
+
+For a design that doesn't suit this view, move the camera nearer or farther in the same direction and change `EYE` in the script to match.
 
 | Item | Colour |
 |---|---|
 | Holder | `#2f6fb4` |
 | Tool | `#858b94` |
-| Baseplate | `#d9dde3` |
+| Background | `#2e3440` |
+| Grid lines | white, 20% opacity |
 
 ## Folder layout
 
