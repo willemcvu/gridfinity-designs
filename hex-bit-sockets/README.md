@@ -1,9 +1,9 @@
 # Hex bit socket holders
 
-For Harbor Freight Pittsburgh 3/8" drive 6-piece hex bit socket sets:
+For Harbor Freight Pittsburgh 3/8" drive 6-piece hex bit socket sets. Not test-printed yet.
 
-- Metric (HF 69546): 4, 5, 6, 7, 8, 10 mm. Printed and tested.
-- SAE (HF 69547): 5/32", 3/16", 7/32", 1/4", 5/16", 3/8". Same pockets as metric; not test-printed yet.
+- Metric (HF 69546): 4, 5, 6, 7, 8, 10 mm.
+- SAE (HF 69547): 5/32", 3/16", 7/32", 1/4", 5/16", 3/8".
 
 ![Metric with sockets](images/metric.png)
 ![Metric](images/metric-empty.png)
