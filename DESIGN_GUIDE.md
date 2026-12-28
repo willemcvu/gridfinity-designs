@@ -82,7 +82,9 @@ For a design that doesn't suit this view, move the camera nearer or farther in t
 
 | Item | Colour |
 |---|---|
-| Holder | `#2f6fb4` (SAE version of a pair: `#b43a3a`) |
+| Holder, metric | `#2f6fb4` (blue) |
+| Holder, SAE | `#b43a3a` (red) |
+| Holder, neither metric nor SAE | `#5a5d62` (dark grey) |
 | Labels | `#f2f2f2` |
 | Tool | `#858b94` |
 | Background | `#2e3440` |

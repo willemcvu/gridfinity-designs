@@ -56,7 +56,7 @@ solid.extrude({ distance: mm(L), operation: "cut", targets: [NAME], name: "Groov
 solid.fillet({ body: NAME, edges: [[wallX, 0, H - 3.5 - R]], radius: "end_r", name: "End corner" });
 solid.chamfer({ body: NAME, edges: [[2, R, H], [2, -R, H], [wallX, 0, H]], distance: "0.8 mm", name: "Lead-in" });
 
-appearance.assign({ bodies: [NAME], color: "#2f6fb4" });
+appearance.assign({ bodies: [NAME], color: "#5a5d62" }); // neutral; metric "#2f6fb4", SAE "#b43a3a"
 browser.visibility({ visible: false, folder: "sketches" });
 expect({ bodies: 1, bbox: { min: [-L / 2, -W / 2, 0], max: [L / 2, W / 2, H] } });
 ({ blank_mm3: blank, finished_mm3: volume() })
