@@ -1,6 +1,6 @@
 # Wrench organizers
 
-For a GearWrench 20-piece combination wrench set. Metric: 6, 8, 10, 12–18 mm. SAE: 1/4"–3/4". Not test-printed yet.
+For a GearWrench 20-piece combination wrench set. Metric: 6, 8, 10, 12–18 mm. SAE: 1/4"–3/4". SAE was test-printed, then revised: low end walls for the 3/4" and clearer labels.
 
 ![Metric with wrenches](images/metric.png)
 ![Metric](images/metric-empty.png)
