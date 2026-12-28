@@ -4,6 +4,6 @@
 |---|---|---|
 | [Breaker bar holder](breaker-bar-holder/) ([HF 58627](https://www.harborfreight.com/12-in-drive-extendable-breaker-bar-58627.html)) | <a href="breaker-bar-holder/"><img src="breaker-bar-holder/images/with-bar.png" width="400" alt="Breaker bar holder"></a> | 10×1 |
 | [Wrench organizers](wrench-organizers/) (GearWrench 20-pc, metric and SAE) | <a href="wrench-organizers/"><img src="wrench-organizers/images/metric.png" width="400" alt="Metric wrench organizer"><img src="wrench-organizers/images/sae.png" width="400" alt="SAE wrench organizer"></a> | 6×3 each |
-| [Hex bit socket holders](hex-bit-sockets/) (Pittsburgh 3/8" drive 6-pc, metric and SAE) | <a href="hex-bit-sockets/"><img src="hex-bit-sockets/images/metric.png" width="400" alt="Metric hex bit socket holder"><img src="hex-bit-sockets/images/sae.png" width="400" alt="SAE hex bit socket holder"></a> | 3×1 each |
+| [Hex bit socket holders](hex-bit-sockets/) (Pittsburgh 3/8" drive 6-pc, metric HF 69546 and SAE HF 69547) | <a href="hex-bit-sockets/"><img src="hex-bit-sockets/images/metric.png" width="400" alt="Metric hex bit socket holder"><img src="hex-bit-sockets/images/sae.png" width="400" alt="SAE hex bit socket holder"></a> | 3×1 each |
 
 Grid squares are 42 mm. To make a matching design, see the [design guide](DESIGN_GUIDE.md).
