@@ -23,7 +23,7 @@ All in mm.
 | Height | whole height units, feet included (4u = 28) |
 | Side clearance, smooth parts | 0.5 per side |
 | Side clearance, knurled parts | 0.8 per side |
-| Lengthwise clearance | 1 at each end |
+| Lengthwise clearance | 2 at each end |
 | Wall height past the tool's centre | 3.5 |
 | Side walls | at least 3 |
 | End walls | at least 4.5 |
@@ -46,7 +46,7 @@ Don't round or change the feet. They have to fit standard baseplates.
 ## Steps
 
 1. **Measure the tool** with calipers: overall length, every diameter, and where each step or taper starts and ends, all from the same end. A photo next to a ruler helps catch missed details.
-2. **Choose the footprint.** Take the tool length plus 2 mm of clearance and two end walls, then round up to whole units.
+2. **Choose the footprint.** Take the tool length plus 4 mm of clearance and two end walls, then round up to whole units.
 3. **Model the tool** as simple bodies named `REF ...`, so you can check the fit.
 4. **Build the holder.** [`templates/starter-holder.ts`](templates/starter-holder.ts) makes the feet, the block and a basic round groove. Add pockets for the tool's other features.
 5. **Use named parameters** for tool sizes and clearances, such as `clr`, so the fit is easy to adjust.
