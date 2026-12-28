@@ -4,9 +4,10 @@ How to make another holder that matches the ones in this repo. The [breaker bar 
 
 ## The look
 
-- **Plain solid blocks.** Flat sides, rounded vertical corners, no text or stacking lip.
+- **Plain solid blocks.** Flat sides, rounded vertical corners, no stacking lip.
 - **Pockets follow the tool.** Match its real steps and tapers instead of cutting one big rectangle.
 - **The tool lies flat and drops in from above.** The walls rise just past its centre, so most of its shape stays visible.
+- **Labels only where sizes need them.** Raised 0.6 mm, bold, and separate bodies so they can print in a second color.
 - **Nothing sticks out.** The holder's end walls enclose both ends of the tool.
 - **Long tools get two holders,** one at each end, with open space between them to grab the tool.
 
@@ -81,7 +82,8 @@ For a design that doesn't suit this view, move the camera nearer or farther in t
 
 | Item | Colour |
 |---|---|
-| Holder | `#2f6fb4` |
+| Holder | `#2f6fb4` (SAE version of a pair: `#b43a3a`) |
+| Labels | `#f2f2f2` |
 | Tool | `#858b94` |
 | Background | `#2e3440` |
 | Grid lines | white, 20% opacity |
