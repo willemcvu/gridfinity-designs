@@ -1,6 +1,6 @@
 # 1/4" drive socket holders
 
-For the 1/4" drive sockets in the Harbor Freight Quinn master set (HF 70261). Not test-printed yet.
+For the 1/4" drive sockets in the Harbor Freight Quinn master set (HF 70261). Printed and tested.
 
 - Metric, 6×1: 4, 4.5, 5, 5.5, 6, 7, 8, 9, 10, 11, 12, 13, 14 mm.
 - SAE, 5×1: 5/32", 3/16", 7/32", 1/4", 9/32", 5/16", 11/32", 3/8", 7/16", 1/2", 9/16".
