@@ -1,6 +1,6 @@
 # Right-angle driver holder
 
-For an 8-piece ratcheting right-angle screwdriver set: the driver plus PH1, PH2, PH3, 3/16", 1/4", T15 and T20 bits. Printed and tested.
+For the Harbor Freight 8-piece ratcheting right-angle screwdriver set (HF 92630): the driver plus PH1, PH2, PH3, 3/16", 1/4", T15 and T20 bits. Printed and tested.
 
 ![Holder with bits](images/with-bits.png)
 ![Holder](images/holder.png)

@@ -1,6 +1,6 @@
 # 18" breaker bar holder
 
-For a flex-head breaker bar 18.25" long with a 0.7" shaft. Printed and tested.
+For the Harbor Freight Pittsburgh 1/2" drive 18" breaker bar (HF 60818). Printed and tested.
 
 ![Holders with bar](images/with-bar.png)
 ![Holders](images/holders.png)
